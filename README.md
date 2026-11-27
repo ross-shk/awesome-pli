@@ -30,6 +30,7 @@ Looking for older tools? The [legacy page](legacy.md) keeps historically interes
 
 ## Libraries
 
+- [libsock](https://github.com/ross-shk/libsock) - Cross-platform socket-level networking library for PL/I.
 - [libnet](https://github.com/ross-shk/libnet) - Socket and networking routines for PL/I, with most of the implementation in PL/I and a small C bridge.
 
 ## Algorithms and Code Examples
